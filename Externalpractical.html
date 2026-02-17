@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Responsive Image Grid</title>
+
+<style>
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: whitesmoke;
+}
+h2 {
+  text-align: center;
+  padding: 20px;
+  color: navy;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+  padding: 20px;
+}
+
+.grid-container img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 3px solid gray;
+}
+
+@media (max-width: 992px) {
+  .grid-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 576px) {
+  .grid-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<h2>Responsive Image Gallery</h2>
+
+<div class="grid-container">
+  <img src="https://media.istockphoto.com/id/144720585/photo/old-car-line-up.jpg?s=612x612&w=0&k=20&c=loMRwp9icm7VaG_xERFeXpcvZo7M-aA-QCX2y7lqVgc=" alt="Image 1">
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6ItX4T81dI0keRsk3i4JZpYZTxWNzT6WMDg&s" alt="Image 2">
+  <img src="https://mir-s3-cdn-cf.behance.net/project_modules/1400/efe5ee43931927.5801f475b647c.jpg" alt="Image 3">
+  <img src="https://i.etsystatic.com/6781332/r/il/9ac6e1/884249585/il_fullxfull.884249585_t55a.jpg" alt="Image 4">
+  <img src="https://i.pinimg.com/1200x/25/ff/0b/25ff0b153b5f5d5553d364b324299e46.jpg" alt="Image 5">
+ </div>
+
+</body>
+</html>
